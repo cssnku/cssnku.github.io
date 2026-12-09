@@ -27,7 +27,7 @@ Tongxin Wei, Ding Wang*. Unveiling Privacy Issues in <strong>Large Language Mod
 <br><br>
 Tongxin Wei, Ding Wang*. Risk-Based Dynamic Authentication. Chinese Journal of Computers (in Chinese), 2026. &nbsp;&nbsp;<u><a href="{{ site.url }}{{ site.baseurl }}/uploads/publications/cjc26-v9.pdf">pdf</a></u><br> (魏同心, 汪定*. 基于风险的动态身份认证方案研究. 计算机学报, 2026)
 <br><br>
-Yihe Duan, Ding Wang*, Zihan Wang. A Coercion-Resistant Password Management Protocol. Journal of Software (in Chinese) 2026, Accepted.&nbsp;&nbsp;<!-- <u><a href="{{ site.url }}{{ site.baseurl }}/uploads/publications/cjc26-v9.pdf">pdf</a></u><br>  --><br>(段逸赫, 汪定*, 王子涵. 抗胁迫攻击的口令管理协议. 软件学报, 2026)
+Yihe Duan, Ding Wang*, Zihan Wang. A Coercion-Resistant Password Management Protocol. Journal of Software (in Chinese) 2026, Accepted.&nbsp;&nbsp;<br>(段逸赫, 汪定*, 王子涵. 抗胁迫攻击的口令管理协议. 软件学报, 2026)
 <br><br>
 Jingyu Yao, Ding Wang*. LuTBA: Lightweight and Updatable <strong>Touch-based Authentication</strong> Scheme for Mobile Devices. IEEE Transactions on Information Forensics and Security (<strong>TIFS</strong>), 2026, Doi: 10.1109/TIFS.2026.3744613 &nbsp;&nbsp;<u><a href="{{ site.url }}{{ site.baseurl }}/uploads/publications/TIFS2026-LuTBA.pdf">pdf</a></u>
 <br><br>
